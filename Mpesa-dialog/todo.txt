@@ -1,0 +1,29 @@
+Simple test I will focus on 
+ ->loops(not yet understood)
+ ->variables
+ ->conditions
+ ->inputs
+ 
+ #Project requirements.
+ Create a simple mpesa dialog:
+    ->Display 
+    ->Safaricom
+    ->Mpesa
+
+Ask the user to choose an option to continue
+Akichoose safaricom display what you usually see ukichoose io option kwa simu.
+
+na akichoose mpesa display izo options ukuwa hapo. Send money...etc.. Umalizie hapo
+
+#Safaricom options:
+       ->(Primary) Safaricom+
+       ->My Account
+       ->M-Banking Services
+
+#M-PESA options:
+  ->(primary)
+  ->Send Money
+  ->Withdraw Cash
+  ->Loans and Savings
+  ->Lipa na M-PESA
+  ->My Account

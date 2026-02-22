@@ -1,0 +1,19 @@
+For loops
+Nested loops
+lists, sets and tuples
+Dictionaries
+Random module
+Functions
+#Create a quiz game that
+#Randomly selects Qns
+#stores qns, options and answer in one place
+#tracks score
+#prevents qn repetition
+#Shows final result
+
+
+#Hint for functions
+#display qn 
+#get user answer, compare with real answer and update score.
+#Show score
+#Start game function
